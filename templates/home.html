@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WE TOGETHER — Travel beyond boundaries</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent1:#0b76ff;
+      --accent2:#00c2ff;
+      --dark:#041e2a;
+      --muted:#6b7780;
+      --header-height:104px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Roboto,Arial;color:var(--dark);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+
+    /* Header */
+    header.sitebar {
+      width:100%;
+      background: linear-gradient(90deg,var(--accent1),var(--accent2));
+      height:var(--header-height);
+      display:flex;
+      align-items:center;
+      padding:0 28px;
+      box-shadow: 0 8px 30px rgba(6,30,60,0.10);
+    }
+    .brand {
+      display:flex; align-items:center; gap:16px;
+    }
+    .logo-wrap{ width:80px; height:80px; border-radius:14px; overflow:hidden; display:flex; align-items:center; justify-content:center; box-shadow:0 8px 28px rgba(0,0,0,0.08); flex-shrink:0; }
+    .logo-wrap img{ width:72px; height:72px; object-fit:cover; border-radius:10px; display:block; }
+
+    .brand-text{ color:white; line-height:1; text-transform:uppercase; }
+    .brand-text .title { font-family:'Playfair Display',serif; font-size:24px; font-weight:700; letter-spacing:0.6px; }
+    .brand-text .subtitle { font-size:12px; color: rgba(255,255,255,0.95); margin-top:4px; font-weight:500; text-transform:none; }
+
+    /* Hero */
+    .hero { position:relative; min-height:80vh; display:flex; align-items:center; justify-content:center; overflow:hidden; background: linear-gradient(180deg,#f6fbff 0%, #ffffff 60%); }
+    .hero::before{ content:""; position:absolute; inset:0; background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=60'); background-size:cover; background-position:center; filter: brightness(.86) saturate(1.02); z-index:0; }
+    .hero::after{ content:""; position:absolute; inset:0; background: linear-gradient(180deg, rgba(4,14,20,0.40), rgba(4,14,20,0.18)); z-index:1; }
+
+    .hero-inner{ position:relative; z-index:2; width:100%; max-width:1180px; padding:36px 28px; display:grid; grid-template-columns: 1fr 420px; gap:32px; align-items:center; }
+
+    /* Left block: single visible headline + statement + CTA */
+    .left{ color: #fff; display:flex; flex-direction:column; gap:18px; align-items:flex-start; min-height:44vh; }
+    .headline{ font-family:'Playfair Display', serif; font-size:48px; margin:0; line-height:1.02; font-weight:700; color:#eaffff; }
+    .statement{ color: rgba(255,255,255,0.94); font-size:18px; max-width:56ch; }
+    .cta-row{ display:flex; gap:12px; align-items:center; margin-top:8px; }
+    .btn-cta{ background: linear-gradient(90deg,var(--accent1), var(--accent2)); color:#fff; border:none; padding:12px 18px; border-radius:12px; font-weight:700; cursor:pointer; box-shadow:0 14px 36px rgba(11,118,255,0.14); transition: transform .16s; font-size:15px; }
+    .btn-cta:hover{ transform: translateY(-4px); }
+
+    /* Right preview card */
+    .preview{ display:flex; align-items:center; justify-content:center; }
+    .card{ width:100%; border-radius:14px; padding:14px; background:white; box-shadow:0 26px 60px rgba(6,30,60,0.08); }
+    .card-img{ height:190px; border-radius:12px; overflow:hidden; margin-bottom:12px; }
+    .card-img img{ width:100%; height:100%; object-fit:cover; display:block; }
+    .card-title{ font-weight:800; color:var(--dark); font-size:16px; }
+    .card-sub{ color:var(--muted); margin-top:6px; font-size:14px; }
+    .card-actions{ display:flex; gap:10px; justify-content:flex-end; margin-top:12px; }
+    .btn-small{ padding:8px 12px; border-radius:10px; border:none; cursor:pointer; font-weight:700; }
+    .btn-small.primary{ background:linear-gradient(90deg,var(--accent1),var(--accent2)); color:white; box-shadow:0 10px 30px rgba(11,118,255,0.12); }
+    .btn-small.ghost{ background:transparent; border:1px solid rgba(3,20,30,0.06); color:var(--dark); }
+
+    @media (max-width:980px){
+      .hero-inner{ grid-template-columns:1fr; padding:22px; gap:18px; }
+      .headline{ font-size:34px; }
+      .logo-wrap{ width:62px; height:62px; }
+      .card-img{ height:150px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER: brand with your logo (use the image you copied to static/logo.png) -->
+  <header class="sitebar" role="banner">
+    <a class="brand" href="/">
+      <div class="logo-wrap">
+        <img src="/static/logo.png" alt="WeTogether logo">
+      </div>
+      <div class="brand-text">
+        <div class="title">WE TOGETHER</div>
+        <div class="subtitle">Travel beyond boundaries</div>
+      </div>
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <main class="hero" role="main">
+    <div class="hero-inner">
+      <div class="left">
+        <!-- ONE headline only -->
+        <div class="headline">Travel beyond boundaries</div>
+
+        <!-- one supporting statement -->
+        <div class="statement">Budget-aware itineraries for young explorers — discover places that fit your wallet and your vibe.</div>
+
+        <div class="cta-row">
+          <form method="get" action="/search" style="margin:0">
+            <button class="btn-cta" type="submit">Explore your trips</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="preview" aria-hidden="true">
+        <div class="card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=60" alt="travel preview">
+          </div>
+          <div>
+            <div class="card-title">Mumbai • Top pick</div>
+            <div class="card-sub">You can visit <strong>Gateway of India</strong> for <strong>₹263</strong></div>
+
+            <div class="card-actions">
+              <a class="btn-small primary" href="/search">Search similar</a>
+              <button class="btn-small ghost" type="button">Save</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+</body>
+</html>
