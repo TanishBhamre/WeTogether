@@ -6,7 +6,6 @@ from sklearn.metrics.pairwise import cosine_similarity
 from openai import OpenAI
 import textwrap
 
-# ---------- CONFIG ----------
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 if not OPENAI_API_KEY:
     st.warning("⚠️ Please set your OPENAI_API_KEY as an environment variable before running.")
@@ -15,7 +14,6 @@ client = OpenAI(api_key=OPENAI_API_KEY)
 EMBEDDING_MODEL = "text-embedding-3-small"
 CHAT_MODEL = "gpt-4o"
 
-# ---------- HELPERS ----------
 @st.cache_data
 def load_travel_csv(path="travel_data.csv"):
     if not os.path.exists(path):
@@ -73,12 +71,10 @@ def call_chat_completion(prompt, system="You are a helpful travel assistant."):
     )
     return response.choices[0].message.content
 
-# ---------- STREAMLIT UI ----------
 st.set_page_config(page_title="WeTogether Travel AI — Planner MVP", layout="wide")
 st.title("🌍 WeTogether — Travel AI Planner (MVP)")
 st.markdown("Plan smart, budget-friendly trips with AI. *(RAG + LLM powered)*")
 
-# Sidebar: Data Upload & Settings
 with st.sidebar:
     st.header("🧭 Setup / Data")
     uploaded = st.file_uploader(
@@ -100,7 +96,6 @@ with st.sidebar:
     use_rag = st.checkbox("Enable RAG (use dataset to ground answers)", value=True)
     top_k = st.slider("RAG: Top K snippets to retrieve", 1, 10, 4)
 
-# ---------- MAIN AREA ----------
 st.subheader("🗺️ Ask or Plan Your Trip")
 user_input = st.text_area(
     "Describe your travel plan or question (optional if using suggestions):",
@@ -114,10 +109,8 @@ with col1:
 with col2:
     btn = st.button("✨ Generate Plan / Suggest Trips")
 
-# ---------- AI Trip Suggestions + Selection ----------
 if df is not None and not df.empty:
     st.subheader("✈️ AI Suggested Trips")
-    # Suggest unique cities (can enhance with AI later)
     suggested_cities = df["city"].unique()[:5].tolist()
     selected_city = st.selectbox("Select a suggested trip:", suggested_cities)
 
@@ -132,12 +125,10 @@ if df is not None and not df.empty:
         st.markdown(f"### 🗓️ Full Itinerary for {selected_city}")
         st.write(itinerary)
 
-# ---------- User Input Mode ----------
 if btn and user_input.strip():
     if not OPENAI_API_KEY:
         st.error("❌ OPENAI_API_KEY not set. Please set it before running.")
     else:
-        # --- LLM Only Mode ---
         if mode == "LLM only" or (mode == "RAG + LLM (recommended)" and (df is None or df.empty)):
             st.info("Calling LLM directly (no RAG context used).")
             prompt = (
@@ -148,7 +139,6 @@ if btn and user_input.strip():
                 out = call_chat_completion(prompt)
             st.markdown("### 🧳 Result")
             st.write(out)
-        # --- RAG Mode ---
         else:
             st.info("Performing semantic search on dataset...")
             with st.spinner("Building index and retrieving top snippets..."):
@@ -166,12 +156,10 @@ if btn and user_input.strip():
             st.markdown("### 🗓️ Generated Itinerary")
             st.write(out)
 
-            # Save session
             if "chats" not in st.session_state:
                 st.session_state["chats"] = []
             st.session_state["chats"].append({"query": user_input, "result": out})
 
-# ---------- Past Chats ----------
 if "chats" in st.session_state and st.session_state["chats"]:
     st.markdown("---")
     st.markdown("## 🕘 Recent Results")
