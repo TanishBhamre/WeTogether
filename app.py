@@ -6,8 +6,6 @@ import numpy as np
 app = Flask(__name__)
 print("trigger deploy")
 
-
-
 CSV_PATH = r"C:\Users\ZEAL INSTITUTE\Downloads\WeTogether\wetogether_trips_3cities.csv"
 
 def load_csv(path=CSV_PATH):
