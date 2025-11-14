@@ -4,9 +4,11 @@ import os
 import numpy as np
 
 app = Flask(__name__)
+print("trigger deploy")
 
 
-CSV_PATH = r"C:\Users\ZEAL INSTITUTE\Downloads\wetogether_trips_3cities.csv"
+
+CSV_PATH = r"C:\Users\ZEAL INSTITUTE\Downloads\WeTogether\wetogether_trips_3cities.csv"
 
 def load_csv(path=CSV_PATH):
     if not os.path.exists(path):
