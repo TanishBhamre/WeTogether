@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Insights — WE TOGETHER</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#0b76ff;
+--dark:#041e2a;
+--text:#334155;
+}
+
+/* GLOBAL */
+
+body{
+margin:0;
+font-family:'Plus Jakarta Sans',sans-serif;
+background:#ffffff;
+color:var(--text);
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 60px;
+background:rgba(4,30,42,0.75);
+backdrop-filter:blur(12px);
+z-index:1000;
+box-sizing:border-box;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+text-decoration:none;
+color:white;
+}
+
+.logo img{
+width:42px;
+border-radius:10px;
+}
+
+.brand-title{
+font-weight:700;
+font-size:18px;
+}
+
+.brand-sub{
+font-size:10px;
+opacity:.7;
+letter-spacing:1px;
+text-transform:uppercase;
+}
+
+.nav-links{
+display:flex;
+gap:28px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:14px;
+opacity:.85;
+}
+
+.nav-links a:hover{
+opacity:1;
+color:#00c2ff;
+}
+
+.ai-btn{
+padding:8px 18px;
+border-radius:40px;
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+color:white;
+font-weight:600;
+}
+
+/* HEADER */
+
+.blog-header{
+padding:160px 8% 80px;
+background:var(--dark);
+color:white;
+}
+
+.blog-header h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(2.5rem,5vw,4rem);
+margin:0;
+}
+
+.category-pill{
+display:inline-block;
+padding:6px 16px;
+background:var(--primary);
+border-radius:50px;
+font-size:12px;
+font-weight:700;
+text-transform:uppercase;
+margin-bottom:20px;
+}
+
+/* FEATURED */
+
+.featured-section{
+margin:-80px 8% 80px;
+position:relative;
+z-index:10;
+}
+
+.featured-card{
+display:grid;
+grid-template-columns:1.2fr 0.8fr;
+background:white;
+border-radius:28px;
+overflow:hidden;
+box-shadow:0 40px 100px rgba(0,0,0,0.1);
+}
+
+.featured-img{
+height:450px;
+background:url("https://images.unsplash.com/photo-1506461883276-594a12b11cf3") center/cover;
+}
+
+.featured-content{
+padding:60px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.meta{
+font-size:12px;
+font-weight:600;
+color:#94a3b8;
+margin-bottom:10px;
+display:flex;
+justify-content:space-between;
+}
+
+.featured-content h2{
+font-family:'Playfair Display',serif;
+font-size:2rem;
+margin:10px 0;
+}
+
+.featured-content p{
+color:#64748b;
+margin-bottom:20px;
+}
+
+.read-btn{
+font-weight:700;
+color:var(--primary);
+text-decoration:none;
+}
+
+/* BLOG GRID */
+
+.container{
+padding:0 8% 100px;
+}
+
+.section-title{
+font-family:'Playfair Display',serif;
+font-size:2rem;
+margin-bottom:40px;
+display:flex;
+align-items:center;
+gap:20px;
+}
+
+.section-title::after{
+content:"";
+height:1px;
+background:#e2e8f0;
+flex-grow:1;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(340px,1fr));
+gap:40px;
+}
+
+.card{
+background:white;
+border-radius:22px;
+overflow:hidden;
+border:1px solid #f1f5f9;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 60px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+height:240px;
+object-fit:cover;
+}
+
+.content{
+padding:26px;
+}
+
+.content h3{
+margin:0 0 10px;
+font-size:1.4rem;
+color:#0f172a;
+}
+
+.content p{
+font-size:.95rem;
+color:#64748b;
+margin-bottom:20px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.featured-card{
+grid-template-columns:1fr;
+}
+
+.featured-img{
+height:250px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<a href="/" class="logo">
+
+<img src="{{ url_for('static', filename='logo.png') }}">
+
+<div>
+<div class="brand-title">WE TOGETHER</div>
+<div class="brand-sub">Travel Beyond Boundaries</div>
+</div>
+
+</a>
+
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/trips">Trips</a>
+<a href="/gallery">Gallery</a>
+<a href="/blog">Blog</a>
+<a href="/faq">FAQ</a>
+<a href="/ai" class="ai-btn">AI Planner</a>
+</div>
+
+</nav>
+
+<!-- HEADER -->
+
+<div class="blog-header">
+<h1>Stories from the <br><i>Uncharted Road.</i></h1>
+</div>
+
+<!-- FEATURED -->
+
+<div class="featured-section">
+
+<div class="featured-card">
+
+<div class="featured-img"></div>
+
+<div class="featured-content">
+
+<div class="meta">
+<span>Featured Guide</span>
+<span>12 Min Read</span>
+</div>
+
+<h2>The Ultimate 2026 Backpacking Guide to North East India</h2>
+
+<p>
+From the bridges of Meghalaya to the monasteries of Tawang, explore the seven sisters on a budget that won't break your heart.
+</p>
+
+<a href="#" class="read-btn">Continue Reading →</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BLOG LIST -->
+
+<div class="container">
+
+<h2 class="section-title">Latest Guides</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="content">
+<div class="meta"><span>BUDGETING</span><span>May 15, 2026</span></div>
+<h3>5 Secret Budget Trips in India Under ₹5000</h3>
+<p>Hostel hopping, local food and general compartments — explore India cheaply.</p>
+<a class="read-btn" href="#">Read Full Guide →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549880181-56a44cf4a9a5">
+<div class="content">
+<div class="meta"><span>COMMUNITY</span><span>May 10, 2026</span></div>
+<h3>Group Travel 101: How to Not Lose Friends</h3>
+<p>Splitting bills, choosing locations and managing group trips.</p>
+<a class="read-btn" href="#">Read Full Guide →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<div class="content">
+<div class="meta"><span>QUICK TRIPS</span><span>May 08, 2026</span></div>
+<h3>Best Pune Weekend Getaways for 2026</h3>
+<p>Hidden riverside campsites and secret trekking paths.</p>
+<a class="read-btn" href="#">Read Full Guide →</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

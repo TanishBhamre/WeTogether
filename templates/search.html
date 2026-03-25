@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WeTogether — Search</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body{font-family:'Poppins',sans-serif;margin:0;background:#f6fbff}
+header{background:linear-gradient(90deg,#0b76ff,#00c2ff);padding:15px;color:white;font-weight:700}
+.container{max-width:1000px;margin:30px auto;padding:20px}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.05)}
+input{padding:10px;width:100%;margin-bottom:10px;border-radius:8px;border:1px solid #ddd}
+button{padding:10px 15px;background:#0b76ff;color:white;border:none;border-radius:8px;cursor:pointer}
+.result{margin-top:15px;padding:10px;border-bottom:1px solid #eee}
+.price{color:#0b76ff;font-weight:700}
+</style>
+</head>
+
+<body>
+
+<header>WE TOGETHER</header>
+
+<div class="container">
+<div class="card">
+<form method="post">
+<input name="destination" placeholder="Destination" value="{{ selected_city or '' }}">
+<input name="budget" type="number" placeholder="Budget (₹)" value="{{ budget_input or '' }}">
+<button type="submit">Search</button>
+</form>
+
+{% if results %}
+  {% for item in results %}
+  <div class="result">
+    <strong>{{ item.title }}</strong><br>
+    {{ item.desc }}<br>
+    <span class="price">₹{{ item.cost }}</span>
+  </div>
+  {% endfor %}
+{% endif %}
+
+</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+City,Place,Distance (km),Cost,Category,Best Season,Rating,Budget Tier
+Pune,Lonavala,173,1807,Other,Winter/Summer,4.0,Low
+Pune,Sinhagad Fort,67,741,Heritage,All Seasons,4.5,Low
+Pune,Aga Khan Palace,149,1476,Other,Summer,3.6,Low
+Pune,Dagdusheth Ganpati,33,422,Other,Monsoon/Winter,4.4,Low
+Pune,Rajgad Fort,153,1893,Heritage,Winter/Summer,4.5,Low
+Pune,Mulshi Dam,117,1503,Nature,Monsoon/Winter,4.0,Low
+Pune,Mahabaleshwar,11,271,Other,Monsoon,4.5,Low
+Pune,Panchgani,97,1368,Other,Monsoon,4.8,Low
+Pune,Pavana Lake,96,983,Nature,Summer,3.7,Low
+Pune,Koregaon Park,98,2085,Park,All Seasons,4.5,Low
+Pune,FC Road,147,1579,Other,Summer,3.7,Low
+Pune,Shaniwar Wada,85,2230,Other,Monsoon/Winter,4.8,Low
+Pune,Parvati Hill,102,2111,Other,Winter/Summer,3.7,Low
+Pune,Osho Ashram,179,2329,Other,Winter,4.9,Low
+Pune,Pune Okayama Friendship Garden,69,1867,Park,Summer,4.0,Low
+Pune,Empress Garden,172,4532,Park,Monsoon,4.1,Medium
+Pune,Pataleshwar Cave Temple,63,1432,Nature,Winter/Summer,4.8,Low
+Pune,Bund Garden,175,1674,Park,Winter/Summer,3.8,Low
+Pune,Khadakwasla Dam,72,834,Nature,Summer,4.0,Low
+Pune,Vetal Tekdi,173,4003,Other,Monsoon,4.5,Medium
+Pune,Raja Dinkar Kelkar Museum,24,312,Other,All Seasons,4.6,Low
+Pune,Khadakwasla,112,1555,Other,Monsoon,4.8,Low
+Pune,Rajiv Gandhi Zoological Park,155,4228,Park,Winter,3.9,Medium
+Pune,Pawna Lake,137,2288,Nature,Winter/Summer,4.2,Low
+Pune,Kune Falls,77,852,Nature,Winter/Summer,4.3,Low
+Pune,Bhuleshwar Temple,77,1881,Spiritual,Summer,4.8,Low
+Pune,Kondeshwar Waterfall,112,1787,Nature,Monsoon,4.3,Low
+Pune,Katraj Lake,33,812,Nature,All Seasons,3.8,Low
+Pune,Lohegaon Lakeside,50,1271,Nature,Summer,4.4,Low
+Pune,Shinde Chhatri,108,1770,Other,Summer,4.3,Low
+Pune,Shivneri Fort,151,4067,Heritage,All Seasons,4.5,Medium
+Pune,Alandi,39,896,Other,Monsoon/Winter,4.6,Low
+Pune,Kasarsai Dam,174,2694,Nature,Winter,4.2,Low
+Pune,Panshet Reservoir,126,1016,Other,Winter/Summer,4.7,Low
+Pune,Tulsi Baug,77,2262,Other,Monsoon,4.3,Low
+Pune,Camp Street Food Lane,37,1004,Other,Winter,4.7,Low
+Pune,Mercantile Library,139,2974,Other,Monsoon,4.1,Low
+Pune,Mulshi Valley Viewpoint,51,1013,Other,Monsoon/Winter,4.8,Low
+Pune,Rajmachi,163,2466,Other,All Seasons,3.7,Low
+Pune,Kamshet (Paragliding),102,2787,Other,Winter,3.9,Low
+Pune,Bhimashankar Wildlife Sanctuary,71,1939,Other,All Seasons,3.7,Low
+Pune,Pune Okayama Park,134,3477,Park,Monsoon/Winter,4.6,Medium
+Pune,Mula-Mutha Riverside,42,945,Other,Monsoon/Winter,3.8,Low
+Pune,Hadapsar Market,145,3943,Shopping,Summer,4.9,Medium
+Pune,Koregaon Lake,148,3643,Nature,Winter/Summer,3.9,Medium
+Pune,Bund Garden Promenade,89,1493,Park,Winter/Summer,4.4,Low
+Pune,Warje Wetlands,122,3390,Other,Summer,3.8,Medium
+Pune,Bopodi Hills,67,630,Other,All Seasons,4.4,Low
+Pune,Fergusson College Road Market,68,1424,Shopping,All Seasons,3.7,Low
+Pune,Sinhagad Viewpoint,171,1589,Other,All Seasons,4.8,Low
+Pune,Pune Heritage Walk,94,898,Heritage,Monsoon,4.0,Low
+Pune,Shivaji Udyan,134,1703,Other,Monsoon,4.5,Low
+Pune,Kundalika Tour Spot,156,3225,Other,Monsoon,4.6,Medium
+Pune,Khadakwasla Picnic Spot,114,1389,Other,All Seasons,4.5,Low
+Pune,Amanora Town Centre,100,1731,Other,Summer,4.7,Low
+Pune,Pune IT Park Walk,23,524,Park,Winter/Summer,3.7,Low
+Pune,Pune East Viewpoint 1,113,2714,Other,All Seasons,3.9,Low
+Pune,Pune North Heritage Site 2,58,1148,Heritage,Monsoon,4.1,Low
+Pune,Pune Ridge Temple 3,81,1472,Spiritual,All Seasons,4.2,Low
+Pune,Pune Old Town Falls 4,150,1523,Nature,Winter/Summer,4.9,Low
+Pune,Pune East Lake 5,13,381,Nature,Monsoon,3.8,Low
+Pune,Pune Central Park 6,134,2491,Park,Summer,4.8,Low
+Pune,Pune Central Waterside 7,52,849,Nature,Summer,3.9,Low
+Pune,Pune Meadows Valley 8,126,1798,Other,Winter/Summer,4.8,Low
+Pune,Pune Central Temple 9,152,3429,Spiritual,Summer,3.8,Medium
+Pune,Pune Central Beach 10,85,1087,Beach,All Seasons,4.4,Low
+Pune,Pune Quarry Promenade 11,148,1382,City Vibes,Winter,3.7,Low
+Pune,Pune Riverbank Promenade 12,159,2939,City Vibes,Monsoon/Winter,3.8,Low
+Pune,Pune Lakeside Promenade 13,140,1366,Nature,Monsoon,3.7,Low
+Pune,Pune West Fort 14,27,617,Heritage,Monsoon,4.1,Low
+Pune,Pune Riverbank Temple 15,155,2079,Spiritual,Monsoon/Winter,3.7,Low
+Pune,Pune West Trail 16,30,516,Adventure,Monsoon/Winter,4.3,Low
+Pune,Pune Hill Point 17,90,2570,Other,Monsoon,4.5,Low
+Pune,Pune Plateau Beach 18,90,1192,Beach,Summer,3.8,Low
+Pune,Pune Old Town Heritage Site 19,175,2554,Heritage,Winter,4.8,Low
+Pune,Pune Central Heritage Site 20,28,229,Heritage,Monsoon/Winter,4.9,Low
+Pune,Pune Hilltop Park 21,35,336,Park,Monsoon,4.3,Low
+Pune,Pune Old Town Trail 22,43,1226,Adventure,All Seasons,4.7,Low
+Pune,Pune East Promenade 23,104,1484,City Vibes,Summer,4.7,Low
+Pune,Pune Meadows Point 24,87,1866,Other,Winter/Summer,4.3,Low
+Pune,Pune Quarry Heritage Site 25,180,4675,Heritage,Winter,4.8,Medium
+Pune,Pune Lakeside Promenade 26,36,1031,Nature,Monsoon,3.9,Low
+Pune,Pune North Lake 27,37,900,Nature,Monsoon,4.0,Low
+Pune,Pune Riverbank Viewpoint 28,164,2071,Other,Winter,3.9,Low
+Pune,Pune Plateau Point 29,172,4603,Other,Monsoon/Winter,4.2,Medium
+Pune,Pune Lakeside Trail 30,23,230,Nature,Summer,4.7,Low
+Pune,Pune West Falls 31,21,169,Nature,Monsoon,4.4,Low
+Pune,Pune Lakeside Lake 32,77,889,Nature,Summer,4.3,Low
+Pune,Pune Hilltop Point 33,119,2420,Other,All Seasons,3.7,Low
+Pune,Pune Quarry Heritage Site 34,48,960,Heritage,Winter,4.4,Low
+Pune,Pune Quarry Promenade 35,47,820,City Vibes,All Seasons,4.0,Low
+Pune,Pune South Beach 36,20,555,Beach,Monsoon,4.5,Low
+Pune,Pune East Market 37,180,1847,Shopping,Monsoon/Winter,4.7,Low
+Pune,Pune South Heritage Site 38,114,3354,Heritage,Winter/Summer,3.8,Medium
+Pune,Pune Lakeside Valley 39,70,1891,Nature,Monsoon,4.7,Low
+Pune,Pune Old Town Viewpoint 40,16,191,Other,Winter,4.6,Low
+Pune,Pune Riverbank Market 41,115,2949,Shopping,Winter/Summer,4.7,Low
+Pune,Pune Quarry Heritage Site 42,78,897,Heritage,Winter/Summer,3.7,Low
+Pune,Pune Plateau Heritage Site 43,19,510,Heritage,Monsoon,3.9,Low
+Pune,Pune Central Temple 44,127,1992,Spiritual,Monsoon,3.9,Low
+Mumbai,Marine Drive,85,1041,City Vibes,Winter,4.0,Low
+Mumbai,Gateway of India,9,263,Other,Winter,4.1,Low
+Mumbai,Colaba Causeway,66,1108,Other,Monsoon/Winter,4.0,Low
+Mumbai,Juhu Beach,4,42,Beach,Winter,3.8,Low
+Mumbai,Chhatrapati Shivaji Terminus,34,300,Other,Monsoon/Winter,4.2,Low
+Mumbai,Sanjay Gandhi National Park,94,2378,Park,Summer,4.4,Low
+Mumbai,Elephanta Caves,66,695,Nature,Monsoon/Winter,3.8,Low
+Mumbai,Haji Ali Dargah,6,141,Spiritual,All Seasons,4.3,Low
+Mumbai,Bandra-Worli Sea Link,104,2063,Other,Winter/Summer,4.8,Low
+Mumbai,Bandra Bandstand,95,2161,Other,Winter,4.2,Low
+Mumbai,Girgaum Chowpatty,86,2430,Other,Monsoon/Winter,4.0,Low
+Mumbai,Versova Beach,109,1170,Beach,Winter,4.3,Low
+Mumbai,Aksa Beach,86,1460,Beach,Summer,4.5,Low
+Mumbai,Global Vipassana Pagoda,71,766,Other,Summer,4.5,Low
+Mumbai,Film City Goregaon,49,2634,Experience,Monsoon/Winter,4.3,Low
+Mumbai,Siddhivinayak Temple,52,1042,Spiritual,All Seasons,4.0,Low
+Mumbai,Worli Sea Face,27,471,Other,Monsoon/Winter,4.4,Low
+Mumbai,Chor Bazaar,42,765,Other,Summer,4.5,Low
+Mumbai,Crawford Market,66,1215,Shopping,Winter/Summer,3.8,Low
+Mumbai,Jehangir Art Gallery,11,156,Other,Winter/Summer,4.4,Low
+Mumbai,Prince of Wales Museum,43,432,Other,Monsoon,4.5,Low
+Mumbai,Hutatma Chowk,29,746,Other,Monsoon,3.6,Low
+Mumbai,Mahim Nature Park,32,948,Park,Monsoon/Winter,4.7,Low
+Mumbai,Mani Bhavan,10,180,Other,Winter/Summer,4.3,Low
+Mumbai,Nariman Point,92,2145,Other,Summer,4.1,Low
+Mumbai,Kamala Nehru Park,19,426,Park,All Seasons,4.8,Low
+Mumbai,Kanheri Caves,111,2768,Nature,All Seasons,4.6,Low
+Mumbai,Dharavi Guided Tour,29,344,Other,Winter/Summer,4.3,Low
+Mumbai,Sewri Flamingo Point,7,141,Other,All Seasons,4.2,Low
+Mumbai,Madh Island,103,4851,Other,Monsoon/Winter,4.4,Medium
+Mumbai,Gorai Beach,97,2678,Beach,Monsoon/Winter,4.7,Low
+Mumbai,Worli Fort,115,2197,Heritage,Monsoon/Winter,4.2,Low
+Mumbai,Dhobi Ghat,21,511,Other,Summer,4.2,Low
+Mumbai,Mumbai Harbour Cruise,97,4714,Experience,Winter,4.6,Medium
+Mumbai,Bhau Daji Lad Museum,67,1250,Other,Monsoon,4.0,Low
+Mumbai,Marve Beach,10,236,Beach,Monsoon,4.0,Low
+Mumbai,Powai Lake,41,1133,Nature,All Seasons,3.8,Low
+Mumbai,Vihar Lake,30,492,Nature,Monsoon,4.5,Low
+Mumbai,Sion Fort,9,154,Heritage,Winter,4.3,Low
+Mumbai,Khotachiwadi Heritage Village,54,505,Heritage,Summer,4.1,Low
+Mumbai,Mumba Devi Temple,99,2064,Spiritual,Winter/Summer,3.6,Low
+Mumbai,ISKCON Juhu,113,2807,Other,Summer,4.2,Low
+Mumbai,Hanging Gardens Mumbai,46,670,Park,Summer,4.7,Low
+Mumbai,Lower Parel Market,107,1842,Shopping,Winter/Summer,4.6,Low
+Mumbai,Kala Ghoda Art Precinct,103,2190,Other,Monsoon,4.2,Low
+Mumbai,Mazgaon Dock Walk,35,615,Other,All Seasons,4.1,Low
+Mumbai,Worli Koli Village,86,1972,Other,Summer,4.5,Low
+Mumbai,Bandra Fort,108,1974,Heritage,Monsoon,4.9,Low
+Mumbai,Siddharth Nagar Walk,69,592,Other,Summer,4.4,Low
+Mumbai,Wadala Wetlands,85,730,Other,Winter/Summer,4.2,Low
+Mumbai,Bhendi Bazaar,111,2015,Other,All Seasons,3.9,Low
+Mumbai,Mazgaon Fish Market,42,531,Shopping,Winter,4.0,Low
+Mumbai,Dadar Flower Market,113,1846,Shopping,Summer,3.9,Low
+Mumbai,Borivali National Park Entrance,11,201,Park,Winter/Summer,4.3,Low
+Mumbai,Mumbai Hilltop Valley 1,45,581,Other,All Seasons,4.6,Low
+Mumbai,Mumbai Hill Waterside 2,84,746,Nature,All Seasons,4.8,Low
+Mumbai,Mumbai Hill Market 3,26,688,Shopping,Monsoon/Winter,3.8,Low
+Mumbai,Mumbai South Trail 4,17,313,Adventure,All Seasons,4.3,Low
+Mumbai,Mumbai Lakeside Market 5,28,510,Nature,Winter,4.6,Low
+Mumbai,Mumbai Quarry Point 6,22,469,Other,Winter/Summer,4.5,Low
+Mumbai,Mumbai Hill Promenade 7,100,2602,City Vibes,Winter,3.7,Low
+Mumbai,Mumbai East Promenade 8,4,113,City Vibes,Monsoon/Winter,4.5,Low
+Mumbai,Mumbai Plateau Beach 9,49,819,Beach,Winter/Summer,3.9,Low
+Mumbai,Mumbai East Viewpoint 10,76,1762,Other,Winter/Summer,3.9,Low
+Mumbai,Mumbai East Viewpoint 11,90,2249,Other,Winter/Summer,4.4,Low
+Mumbai,Mumbai Quarry Heritage Site 12,16,408,Heritage,Monsoon/Winter,4.6,Low
+Mumbai,Mumbai North Falls 13,45,887,Nature,Winter/Summer,4.1,Low
+Mumbai,Mumbai North Garden 14,65,1445,Park,All Seasons,4.7,Low
+Mumbai,Mumbai Meadows Lake 15,106,1991,Nature,Summer,4.8,Low
+Mumbai,Mumbai Riverbank Park 16,82,2264,Park,Summer,4.5,Low
+Mumbai,Mumbai East Lake 17,56,665,Nature,Monsoon/Winter,4.9,Low
+Mumbai,Mumbai Hill Waterside 18,35,754,Nature,Monsoon/Winter,4.6,Low
+Mumbai,Mumbai Central Beach 19,60,1054,Beach,Winter/Summer,4.4,Low
+Mumbai,Mumbai South Valley 20,42,1122,Other,All Seasons,4.0,Low
+Mumbai,Mumbai Riverbank Market 21,58,775,Shopping,Summer,4.3,Low
+Mumbai,Mumbai Old Town Falls 22,86,1405,Nature,All Seasons,4.2,Low
+Mumbai,Mumbai Ridge Garden 23,42,504,Park,Monsoon,4.1,Low
+Mumbai,Mumbai West Heritage Site 24,34,526,Heritage,Monsoon/Winter,4.5,Low
+Mumbai,Mumbai Quarry Fort 25,36,728,Heritage,Monsoon/Winter,4.8,Low
+Mumbai,Mumbai Hilltop Temple 26,11,146,Spiritual,Summer,4.2,Low
+Mumbai,Mumbai North Park 27,98,1302,Park,Summer,4.4,Low
+Mumbai,Mumbai Quarry Valley 28,63,1125,Other,All Seasons,3.7,Low
+Mumbai,Mumbai Central Falls 29,29,490,Nature,Monsoon,4.0,Low
+Mumbai,Mumbai Hill Lake 30,75,1208,Nature,Monsoon/Winter,4.3,Low
+Mumbai,Mumbai South Temple 31,55,1645,Spiritual,Monsoon/Winter,4.0,Low
+Mumbai,Mumbai Lakeside Lake 32,90,1618,Nature,Winter,3.9,Low
+Mumbai,Mumbai Hill Point 33,16,381,Other,Winter,3.8,Low
+Mumbai,Mumbai Meadows Temple 34,69,1995,Spiritual,Winter/Summer,3.8,Low
+Mumbai,Mumbai West Garden 35,28,678,Park,Winter,4.5,Low
+Mumbai,Mumbai North Market 36,98,1915,Shopping,Winter,4.9,Low
+Mumbai,Mumbai Hill Temple 37,107,1312,Spiritual,Monsoon,4.1,Low
+Mumbai,Mumbai South Trail 38,39,324,Adventure,Monsoon/Winter,3.8,Low
+Mumbai,Mumbai Plateau Fort 39,6,176,Heritage,Monsoon/Winter,4.0,Low
+Mumbai,Mumbai Ridge Garden 40,17,374,Park,Summer,3.7,Low
+Mumbai,Mumbai Old Town Point 41,2,41,Other,Summer,4.2,Low
+Mumbai,Mumbai West Waterside 42,44,530,Nature,All Seasons,3.9,Low
+Mumbai,Mumbai North Park 43,111,2054,Park,All Seasons,4.1,Low
+Mumbai,Mumbai North Fort 44,10,206,Heritage,Winter/Summer,3.7,Low
+Mumbai,Mumbai North Valley 45,20,516,Other,Winter,3.7,Low
+Mumbai,Mumbai Hilltop Valley 46,32,339,Other,Summer,4.4,Low
+Nashik,Trimbakeshwar,163,2113,Other,Monsoon/Winter,4.1,Low
+Nashik,Pandavleni Caves,118,1715,Nature,Monsoon/Winter,4.9,Low
+Nashik,Sula Vineyards,83,2748,Nature,Monsoon/Winter,4.8,Low
+Nashik,Anjneri Hill,30,865,Other,Monsoon,4.4,Low
+Nashik,Gangapur Dam,72,1622,Nature,Monsoon,3.9,Low
+Nashik,Igatpuri,146,1409,Other,All Seasons,4.1,Low
+Nashik,Bhandardara,181,3812,Other,Winter,3.6,Medium
+Nashik,Shirdi,78,1837,Spiritual,Winter/Summer,4.7,Low
+Nashik,Kalaram Temple,23,531,Spiritual,Winter,4.6,Low
+Nashik,Muktidham,165,3460,Other,Monsoon,4.2,Medium
+Nashik,Someshwar Waterfall,144,1864,Nature,Monsoon,4.8,Low
+Nashik,Coin Museum Nashik,41,392,Other,Monsoon,4.6,Low
+Nashik,Ramkund,157,3842,Other,Monsoon/Winter,4.8,Medium
+Nashik,Tapovan Caves,117,1256,Nature,Winter/Summer,4.0,Low
+Nashik,Saptashrungi,108,3103,Other,Monsoon/Winter,4.3,Medium
+Nashik,Dugarwadi Waterfall,117,1143,Nature,All Seasons,4.8,Low
+Nashik,Nashik Vineyard Trails,193,4737,Nature,All Seasons,3.7,Medium
+Nashik,Panchvati,177,4671,Other,Monsoon/Winter,4.4,Medium
+Nashik,Gandhi Teerth,10,299,Other,Winter/Summer,4.7,Low
+Nashik,Kumbh Mela Ghats,152,1350,Other,Monsoon,4.2,Low
+Nashik,Nashik Food Street,171,3031,Other,Winter,3.8,Medium
+Nashik,ISKCON Nashik,154,2708,Other,Summer,4.9,Low
+Nashik,Bhaktidham Temple,125,1956,Spiritual,Winter,4.0,Low
+Nashik,Anjaneri Trek,31,832,Adventure,Winter,4.1,Low
+Nashik,Deolali,131,1878,Other,Summer,4.7,Low
+Nashik,Matoshri Garden,145,1277,Park,All Seasons,4.0,Low
+Nashik,Yashwant Park,87,917,Park,Summer,4.7,Low
+Nashik,Kalarama Bazaar,5,112,Other,Monsoon/Winter,4.2,Low
+Nashik,Godavari Riverfront,18,218,Other,Winter,4.4,Low
+Nashik,Kasarwadi Local Walk,132,2872,Other,All Seasons,3.9,Low
+Nashik,Nandur Madhameshwar,145,1577,Other,Winter,4.2,Low
+Nashik,Sinnar Excursions,183,3415,Other,All Seasons,4.9,Medium
+Nashik,Nilgiri Point,160,4093,Other,Winter/Summer,3.8,Medium
+Nashik,Fortified Walks Nashik,146,1211,Heritage,Summer,3.7,Low
+Nashik,Kalamai Point,34,617,Other,All Seasons,4.4,Low
+Nashik,Gonde Falls,44,834,Nature,Winter/Summer,4.0,Low
+Nashik,Old Jalgaon Road Market,185,2592,Shopping,Summer,4.9,Low
+Nashik,Rajiv Gandhi Museum,67,1209,Other,Monsoon,4.1,Low
+Nashik,Vishram Bagh,158,3030,Other,Monsoon,4.7,Medium
+Nashik,Nashik Ridge Point 1,75,1874,Other,Summer,4.0,Low
+Nashik,Nashik Hilltop Heritage Site 2,134,1859,Heritage,All Seasons,4.0,Low
+Nashik,Nashik West Promenade 3,81,2140,City Vibes,Monsoon/Winter,4.9,Low
+Nashik,Nashik Meadows Trail 4,130,3514,Adventure,Summer,4.3,Medium
+Nashik,Nashik Lakeside Viewpoint 5,93,1424,Nature,Monsoon/Winter,4.1,Low
+Nashik,Nashik Ridge Fort 6,87,2360,Heritage,Winter/Summer,3.9,Low
+Nashik,Nashik Lakeside Heritage Site 7,103,1353,Heritage,Summer,3.7,Low
+Nashik,Nashik Hilltop Falls 8,195,3589,Nature,Summer,4.1,Medium
+Nashik,Nashik Hilltop Viewpoint 9,174,4425,Other,Winter/Summer,4.9,Medium
+Nashik,Nashik Lakeside Promenade 10,131,3828,Nature,Monsoon,4.3,Medium
+Nashik,Nashik Ridge Beach 11,156,2387,Beach,All Seasons,4.7,Low
+Nashik,Nashik Ridge Promenade 12,117,1192,City Vibes,Summer,3.6,Low
+Nashik,Nashik Central Viewpoint 13,41,697,Other,Winter/Summer,4.9,Low
+Nashik,Nashik Ridge Trail 14,24,439,Adventure,Winter,4.0,Low
+Nashik,Nashik East Garden 15,182,3047,Park,All Seasons,4.7,Medium
+Nashik,Nashik West Park 16,177,4762,Park,Summer,4.8,Medium
+Nashik,Nashik Old Town Falls 17,165,3928,Nature,Summer,4.7,Medium
+Nashik,Nashik South Fort 18,14,302,Heritage,Monsoon,4.4,Low
+Nashik,Nashik Quarry Lake 19,78,2335,Nature,Winter/Summer,3.7,Low
+Nashik,Nashik Plateau Heritage Site 20,30,741,Heritage,Winter/Summer,4.7,Low
+Nashik,Nashik Plateau Waterside 21,118,1375,Nature,Winter,4.8,Low
+Nashik,Nashik Hill Market 22,16,242,Shopping,All Seasons,4.0,Low
+Nashik,Nashik Riverbank Viewpoint 23,100,1747,Other,Monsoon,4.3,Low
+Nashik,Nashik East Temple 24,149,3426,Spiritual,Monsoon,3.8,Medium
+Nashik,Nashik Quarry Valley 25,25,535,Other,Summer,4.4,Low
+Nashik,Nashik Lakeside Temple 26,66,1250,Nature,Monsoon/Winter,3.8,Low
+Nashik,Nashik Lakeside Valley 27,123,2710,Nature,Summer,3.9,Low
+Nashik,Nashik West Trail 28,7,194,Adventure,Summer,4.8,Low
+Nashik,Nashik Meadows Trail 29,178,3564,Adventure,All Seasons,4.2,Medium
+Nashik,Nashik East Garden 30,93,2764,Park,Winter,4.4,Low
+Nashik,Nashik Ridge Garden 31,113,2620,Park,Summer,4.7,Low
+Nashik,Nashik Hilltop Beach 32,55,1649,Beach,Summer,3.7,Low
+Nashik,Nashik Riverbank Park 33,102,2099,Park,Monsoon/Winter,4.0,Low
+Nashik,Nashik South Valley 34,184,2667,Other,Winter/Summer,4.1,Low
+Nashik,Nashik Old Town Valley 35,7,143,Other,Winter/Summer,4.6,Low
+Nashik,Nashik Old Town Lake 36,17,476,Nature,Winter/Summer,4.2,Low
+Nashik,Nashik Quarry Lake 37,78,1955,Nature,Monsoon,4.4,Low
+Nashik,Nashik Old Town Trail 38,95,1217,Adventure,Monsoon,4.4,Low
+Nashik,Nashik Quarry Garden 39,178,4382,Park,Winter/Summer,4.5,Medium
+Nashik,Nashik South Heritage Site 40,40,872,Heritage,Winter/Summer,4.4,Low
+Nashik,Nashik Lakeside Waterside 41,84,2129,Nature,All Seasons,4.4,Low
+Nashik,Nashik Meadows Garden 42,192,2091,Park,Winter,4.0,Low
+Nashik,Nashik Hilltop Park 43,111,1316,Park,Monsoon,4.6,Low
+Nashik,Nashik East Lake 44,98,1928,Nature,Winter,4.7,Low
+Nashik,Nashik Central Temple 45,70,1967,Spiritual,Summer,4.9,Low
+Nashik,Nashik Lakeside Park 46,80,1953,Nature,Winter,4.6,Low
+Nashik,Nashik Quarry Trail 47,124,3618,Adventure,Monsoon,4.6,Medium
+Nashik,Nashik Central Temple 48,62,1669,Spiritual,Winter/Summer,4.5,Low
+Nashik,Nashik Meadows Garden 49,106,3103,Park,Monsoon/Winter,4.1,Medium
+Nashik,Nashik Old Town Valley 50,106,880,Other,Monsoon/Winter,3.8,Low
+Nashik,Nashik Meadows Falls 51,99,2257,Nature,Winter/Summer,3.9,Low
+Nashik,Nashik Hill Fort 52,102,2661,Heritage,Winter,3.7,Low
+Nashik,Nashik South Garden 53,64,1175,Park,Monsoon/Winter,4.7,Low
+Nashik,Nashik Hill Trail 54,148,2251,Adventure,Monsoon/Winter,3.9,Low
+Nashik,Nashik Riverbank Fort 55,21,461,Heritage,Summer,4.8,Low
+Nashik,Nashik Old Town Valley 56,82,1827,Other,All Seasons,3.8,Low
+Nashik,Nashik Central Park 57,14,205,Park,Summer,3.8,Low
+Nashik,Nashik West Trail 58,65,1788,Adventure,Monsoon,4.1,Low
+Nashik,Nashik Hilltop Valley 59,99,2252,Other,Winter/Summer,4.5,Low
+Nashik,Nashik Old Town Market 60,143,2462,Shopping,Winter/Summer,4.5,Low
+Nashik,Nashik Lakeside Valley 61,111,2487,Nature,Summer,4.4,Low 

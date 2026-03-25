@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WE TOGETHER — Travel Beyond Boundaries</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+
+<style>
+
+/* TRIP CARD */
+
+.trip-card{
+background:white;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,0.15);
+transition:0.35s;
+display:flex;
+flex-direction:column;
+}
+
+.trip-card:hover{
+transform:translateY(-8px);
+box-shadow:0 30px 60px rgba(0,0,0,0.25);
+}
+
+/* IMAGE */
+
+.trip-image{
+width:100%;
+height:220px;
+overflow:hidden;
+}
+
+.trip-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.4s;
+}
+
+.trip-card:hover img{
+transform:scale(1.05);
+}
+
+/* CONTENT */
+
+.trip-content{
+padding:22px;
+}
+
+.trip-badge{
+display:inline-block;
+font-size:12px;
+font-weight:600;
+padding:4px 12px;
+border-radius:20px;
+background:#ffe5e8;
+color:#ff4d5a;
+margin-bottom:10px;
+}
+
+.trip-title{
+font-size:20px;
+margin-bottom:8px;
+}
+
+.trip-meta{
+font-size:13px;
+color:#777;
+margin-bottom:15px;
+}
+
+/* BOTTOM */
+
+.trip-bottom{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.trip-price{
+font-size:20px;
+font-weight:700;
+color:#0b76ff;
+}
+
+/* BUTTONS */
+
+.trip-buttons{
+display:flex;
+gap:10px;
+}
+
+.btn{
+padding:8px 14px;
+border-radius:20px;
+font-size:13px;
+font-weight:600;
+text-decoration:none;
+}
+
+.details{
+background:#f1f4f8;
+color:#0b76ff;
+}
+
+.book{
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+color:white;
+}
+
+/* TRENDING */
+
+.trending{
+padding:140px 8%;
+background:var(--light);
+}
+
+.trending h2{
+text-align:center;
+font-family:'Playfair Display';
+font-size:3rem;
+margin-bottom:70px;
+}
+
+/* SAME GRID AS TRIPS PAGE */
+
+.trips{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:40px;
+max-width:1200px;
+margin:auto;
+}
+
+.trip-card{
+transition:0.3s;
+}
+
+.trip-card:hover{
+transform:translateY(-8px);
+box-shadow:0 25px 60px rgba(0,0,0,0.2);
+}
+
+:root{
+--primary:#0b76ff;
+--accent:#00c2ff;
+--dark:#020617;
+--light:#f8fafc;
+--text:#64748b;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Plus Jakarta Sans',sans-serif;
+background:
+radial-gradient(circle at 20% 20%, rgba(11,118,255,0.15), transparent 40%),
+radial-gradient(circle at 80% 70%, rgba(0,194,255,0.15), transparent 40%),
+#ffffff;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 60px;
+background:black;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo img{
+width:42px;
+}
+
+.logo-text{
+color:white;
+}
+
+.logo-text .title{
+font-size:1.1rem;
+font-weight:700;
+}
+
+.logo-text .subtitle{
+font-size:10px;
+opacity:.6;
+letter-spacing:1px;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:0.9rem;
+opacity:.9;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:var(--accent);
+}
+
+/* BUTTONS */
+
+.ai-btn{
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+padding:8px 18px;
+border-radius:30px;
+font-weight:600;
+}
+
+.book-btn{
+background:white;
+color:black !important;
+padding:8px 18px;
+border-radius:30px;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-video{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(to bottom,rgba(0,0,0,.5),rgba(0,0,0,.8));
+z-index:-1;
+}
+
+.hero-content{
+max-width:800px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:5rem;
+margin-bottom:20px;
+}
+
+.hero span{
+color:var(--accent);
+}
+
+.hero p{
+opacity:.8;
+margin-bottom:30px;
+}
+
+.hero-btn{
+background:black;
+padding:16px 36px;
+border-radius:40px;
+text-decoration:none;
+color:white;
+font-weight:700;
+transition:.3s;
+}
+
+.hero-btn:hover{
+background:#111;
+transform:translateY(-2px);
+}
+
+/* DESTINATIONS */
+
+.destinations{
+padding:120px 8%;
+background:#fff;
+}
+
+.destinations h2{
+text-align:center;
+font-family:'Playfair Display';
+font-size:2.8rem;
+margin-bottom:60px;
+}
+
+/* DESTINATIONS CAROUSEL */
+
+.carousel{
+overflow:hidden;
+max-width:1200px;
+margin:auto;
+}
+
+.carousel-track{
+display:flex;
+gap:30px;
+animation:scroll 18s linear infinite;
+}
+
+.slide{
+min-width:340px;
+border-radius:25px;
+overflow:hidden;
+position:relative;
+transition:0.4s;
+}
+
+.slide img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.carousel-track:hover{
+animation-play-state:paused;
+}
+
+.slide:hover{
+transform:scale(1.05);
+}
+
+/* AUTO SCROLL */
+
+@keyframes scroll{
+
+0%{
+transform:translateX(0);
+}
+
+100%{
+transform:translateX(-50%);
+}
+
+}
+
+
+.slide img{
+width:100%;
+height:420px;
+object-fit:cover;
+}
+
+.slide h3{
+position:absolute;
+bottom:20px;
+left:20px;
+color:white;
+font-size:28px;
+}
+
+/* STORY */
+
+.story{
+padding:140px 8%;
+background:#020617;
+color:white;
+text-align:center;
+}
+
+.story h2{
+font-family:'Playfair Display';
+font-size:3.5rem;
+margin-bottom:20px;
+}
+
+.story p{
+max-width:600px;
+margin:auto;
+opacity:.7;
+}
+
+
+
+
+/* CTA */
+
+.cta-section{
+padding:120px 8%;
+display:flex;
+justify-content:center;
+background:#f1f5f9;
+}
+
+.cta-container{
+max-width:1100px;
+width:100%;
+text-align:center;
+padding:70px 50px;
+border-radius:40px;
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+color:white;
+box-shadow:0 40px 80px rgba(0,0,0,0.25);
+}
+
+.cta-container h2{
+font-family:'Playfair Display';
+font-size:3rem;
+margin-bottom:10px;
+}
+
+.cta-container p{
+opacity:.9;
+margin-bottom:25px;
+}
+
+.cta-button{
+background:white;
+color:#0b76ff;
+padding:16px 40px;
+border-radius:40px;
+font-weight:700;
+text-decoration:none;
+display:inline-block;
+margin-bottom:35px;
+transition:.3s;
+}
+
+.cta-button:hover{
+transform:translateY(-3px);
+}
+
+.community-links{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-bottom:20px;
+}
+
+.community-btn{
+padding:10px 22px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+background:rgba(255,255,255,0.25);
+color:white;
+transition:.3s;
+}
+
+.community-btn:hover{
+background:white;
+color:#0b76ff;
+}
+
+.contact-number{
+margin-top:10px;
+font-weight:600;
+}
+
+.footer{
+background:#020617;
+color:white;
+padding:80px 8% 40px;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+}
+
+.footer-links,
+.footer-community{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.footer-links a,
+.footer-community a{
+color:#94a3b8;
+text-decoration:none;
+}
+
+.footer-links a:hover,
+.footer-community a:hover{
+color:white;
+}
+
+.footer-copy{
+text-align:center;
+margin-top:40px;
+opacity:.5;
+font-size:13px;
+}
+
+/* FOOTER */
+
+footer{
+padding:80px 8%;
+background:#fff;
+border-top:1px solid #eee;
+}
+
+.footer-grid{
+display:flex;
+justify-content:space-between;
+flex-wrap:wrap;
+gap:40px;
+}
+
+footer p{
+margin-top:60px;
+text-align:center;
+color:#666;
+font-size:12px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="{{ url_for('static', filename='logo.png') }}">
+
+<div class="logo-text">
+<div class="title">WETOGETHER</div>
+<div class="subtitle">TRAVEL BEYOND BOUNDARIES</div>
+</div>
+
+</div>
+
+<div class="nav-links">
+
+<a href="{{ url_for('trips_page') }}">Trips</a>
+<a href="{{ url_for('gallery_page') }}">Gallery</a>
+<a href="{{ url_for('blog_page') }}">Blog</a>
+<a href="{{ url_for('faq_page') }}">FAQ</a>
+
+<a href="{{ url_for('ai_page') }}" class="ai-btn">AI Planner</a>
+
+<a href="{{ url_for('trips_page') }}" class="book-btn">Book Trip</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<video autoplay muted loop playsinline class="hero-video">
+<source src="{{ url_for('static', filename='hero.mp4') }}" type="video/mp4">
+</video>
+
+<div class="hero-content">
+
+<h1>Explore the <span>Unexplored</span></h1>
+
+<p>AI powered adventures crafted for the next generation of explorers.</p>
+
+<a href="{{ url_for('ai_page') }}" class="hero-btn">
+Start Your Journey With AI
+</a>
+
+</div>
+
+</section>
+
+<!-- DESTINATIONS -->
+
+<section class="destinations">
+
+<h2>Popular Escapes</h2>
+
+<div class="carousel">
+
+<div class="carousel-track">
+
+<!-- ORIGINAL -->
+
+<a href="{{ url_for('gallery_page') }}?place=himachal" class="slide">
+<img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1">
+<h3>Himachal</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=goa" class="slide">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<h3>Goa</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=rajasthan" class="slide">
+<img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=900&q=80">
+<h3>Rajasthan</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=ladakh" class="slide">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+<h3>Ladakh</h3>
+</a>
+
+<!-- DUPLICATE (for smooth infinite scroll) -->
+
+<a href="{{ url_for('gallery_page') }}?place=himachal" class="slide">
+<img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1">
+<h3>Himachal</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=goa" class="slide">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<h3>Goa</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=rajasthan" class="slide">
+<img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=900&q=80">
+<h3>Rajasthan</h3>
+</a>
+
+<a href="{{ url_for('gallery_page') }}?place=ladakh" class="slide">
+<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e">
+<h3>Ladakh</h3>
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STORY -->
+
+<section class="story">
+
+<h2>Travel isn't a place.<br>It's a feeling.</h2>
+
+<p>
+WeTogether brings explorers together through curated trips,
+community experiences and AI powered planning.
+</p>
+
+</section>
+
+<!-- TRENDING -->
+
+<section class="trending">
+
+<h2>Trending Adventures</h2>
+
+<div class="trips">
+
+{% for trip in trending %}
+    {% include "components/trip_card.html" %}
+{% endfor %}
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<!-- CTA SECTION -->
+
+<section class="cta-section">
+
+<div class="cta-container">
+
+<h2>Ready for Your Next Adventure?</h2>
+
+<p>Plan your trip with AI or connect with the WETogether community.</p>
+
+<a href="{{ url_for('ai_page') }}" class="cta-button">
+Plan My Trip
+</a>
+
+<div class="community-links">
+
+<a href="https://whatsapp.com/channel/0029VauriQ48vd1Sogn9Ck2u" target="_blank" class="community-btn">
+Join WhatsApp Community
+</a>
+
+<a href="https://www.instagram.com/wetogether.travel" target="_blank" class="community-btn">
+Instagram
+</a>
+
+<a href="https://youtube.com/@wetogether.travel" target="_blank" class="community-btn">
+YouTube
+</a>
+
+</div>
+
+<p class="contact-number">
+📞 Contact: 7758880155
+</p>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-brand">
+<h3>WETOGETHER</h3>
+<p>Travel beyond boundaries.</p>
+</div>
+
+<div class="footer-links">
+<h4>Explore</h4>
+
+<a href="{{ url_for('trips_page') }}">Trips</a>
+<a href="{{ url_for('gallery_page') }}">Gallery</a>
+<a href="{{ url_for('blog_page') }}">Blog</a>
+<a href="{{ url_for('faq_page') }}">Support</a>
+
+</div>
+
+<div class="footer-community">
+<h4>Community</h4>
+
+<a href="https://whatsapp.com/channel/0029VauriQ48vd1Sogn9Ck2u" target="_blank">WhatsApp</a>
+
+<a href="https://www.instagram.com/wetogether.travel" target="_blank">Instagram</a>
+
+<a href="https://youtube.com/@wetogether.travel" target="_blank">YouTube</a>
+
+</div>
+
+</div>
+
+<p class="footer-copy">
+© 2026 WETOGETHER
+</p>
+
+</footer>
+
+</body>
+</html>

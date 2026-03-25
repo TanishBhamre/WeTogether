@@ -1,0 +1,43 @@
+<div class="trip-card">
+
+<img src="{{ trip.image }}?auto=format&fit=crop&w=900&q=60" class="trip-img">
+
+<div class="trip-content">
+
+<div class="trip-badge">
+{% if trip.views > 150 %}
+🔥 Trending
+{% else %}
+🌍 Adventure
+{% endif %}
+</div>
+
+<h3 class="trip-title">{{ trip.title }}</h3>
+
+<div class="trip-meta">
+⭐ {{ trip.rating }} • 👥 {{ trip.travelers }} travelers
+</div>
+
+<div class="trip-bottom">
+
+<div class="trip-price">
+₹{{ trip.price }}
+</div>
+
+<div class="trip-buttons">
+
+<a href="/trips/{{ trip.id }}" class="btn details">
+View Details
+</a>
+
+<a href="#" class="btn book">
+Book Now
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>

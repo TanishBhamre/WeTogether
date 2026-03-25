@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Travel Planner - We Together</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --accent1:#0b76ff;
+  --accent2:#00c2ff;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+  min-height:100vh;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo img{
+  width:40px;
+  border-radius:6px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+  margin-left:25px;
+  font-weight:500;
+}
+
+/* HERO */
+.container{
+  text-align:center;
+  margin-top:80px;
+  padding:0 20px;
+}
+
+h1{
+  font-size:40px;
+  margin-bottom:20px;
+}
+
+.subtitle{
+  opacity:0.8;
+  margin-bottom:40px;
+}
+
+/* INPUT SECTION */
+.search-box{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  max-width:900px;
+  margin:auto;
+}
+
+.search-box input{
+  flex:1;
+  padding:18px 20px;
+  border-radius:14px;
+  border:none;
+  font-size:15px;
+  outline:none;
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(10px);
+  color:white;
+}
+
+.search-box input::placeholder{
+  color:rgba(255,255,255,0.7);
+}
+
+.search-box button{
+  padding:18px 28px;
+  border-radius:14px;
+  border:none;
+  background:linear-gradient(90deg,var(--accent1),var(--accent2));
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.search-box button:hover{
+  transform:translateY(-4px);
+  box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* SUGGESTION CHIPS */
+.suggestions{
+  margin-top:30px;
+}
+
+.chip{
+  display:inline-block;
+  padding:8px 15px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.15);
+  margin:5px;
+  font-size:13px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.chip:hover{
+  background:rgba(255,255,255,0.3);
+}
+
+/* RESULT SECTION */
+.result-box{
+  margin-top:50px;
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+  background:white;
+  color:#041e2a;
+  padding:30px;
+  border-radius:18px;
+  display:none;
+  text-align:left;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <img src="/static/logo.png">
+    <div>WE TOGETHER</div>
+  </div>
+
+  <div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/trips">Trips</a>
+    <a href="/gallery">Gallery</a>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+  <h1>AI Travel Planner</h1>
+  <div class="subtitle">
+    Tell us where you want to go and we’ll design your perfect budget trip ✨
+  </div>
+
+  <div class="search-box">
+    <input type="text" id="userInput"
+      placeholder="I am from Pune, want to visit Mumbai for 2 days, budget 2000">
+    <button onclick="askAI()">Ask AI</button>
+  </div>
+
+  <div class="suggestions">
+    <div class="chip" onclick="fillExample('Trip from Pune to Goa for 3 days under 5000')">Goa under 5000</div>
+    <div class="chip" onclick="fillExample('2 day trip to Mumbai under 3000')">Mumbai weekend</div>
+    <div class="chip" onclick="fillExample('Budget trip to Manali from Delhi for 4 days')">Manali adventure</div>
+  </div>
+
+  <div class="result-box" id="resultBox"></div>
+</div>
+
+<script>
+function fillExample(text){
+  document.getElementById("userInput").value = text;
+}
+
+async function askAI(){
+  const input = document.getElementById("userInput").value;
+  const resultBox = document.getElementById("resultBox");
+
+  resultBox.style.display = "block";
+  resultBox.innerHTML = "Planning your trip... ✈️";
+
+  const response = await fetch("/api/ai-plan", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ message: input })
+  });
+
+  const data = await response.json();
+
+  if(data.error){
+    resultBox.innerHTML = "Something went wrong.";
+    return;
+  }
+
+  resultBox.innerHTML = `
+    <h2>${data.destination} Trip Plan</h2>
+    <p><strong>Overview:</strong> ${data.overview}</p>
+    <p><strong>Budget:</strong> ₹${data.budget}</p>
+    <p><strong>Days:</strong> ${data.days}</p>
+    <h3>Itinerary</h3>
+    <ul>
+      ${data.itinerary.map(day => `<li>${day}</li>`).join("")}
+    </ul>
+  `;
+}
+</script>
+
+</body>
+</html>

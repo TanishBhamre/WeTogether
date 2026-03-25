@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WE TOGETHER</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+font-family:'Plus Jakarta Sans',sans-serif;
+background:#050505;
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:rgba(0,0,0,0.65);
+backdrop-filter:blur(16px);
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+/* HERO */
+
+.hero{
+height:85vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.9)),
+url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=2000");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+/* TRIP CARDS */
+
+.trip-card{
+border-radius:20px;
+overflow:hidden;
+cursor:pointer;
+transition:.4s;
+position:relative;
+}
+
+.trip-card img{
+height:320px;
+width:100%;
+object-fit:cover;
+transition:.6s;
+}
+
+.trip-card:hover img{
+transform:scale(1.1);
+}
+
+.overlay{
+position:absolute;
+bottom:0;
+left:0;
+right:0;
+padding:22px;
+background:linear-gradient(to top,rgba(0,0,0,.95),transparent);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header class="navbar sticky top-0 z-50">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+
+<a href="/" class="flex items-center gap-3">
+
+<img src="{{ url_for('static', filename='logo.png') }}" 
+class="h-12 w-12 rounded-full object-cover">
+
+<div>
+
+<div class="text-xl font-bold tracking-wide">
+WE TOGETHER
+</div>
+
+<div class="text-xs text-gray-400 tracking-wider">
+TRAVEL BEYOND BOUNDARIES
+</div>
+
+</div>
+
+</a>
+
+<nav class="hidden md:flex gap-10 text-sm text-gray-300">
+
+<a href="/ai" class="hover:text-white transition">
+Explore
+</a>
+
+<a href="/trips" class="hover:text-white transition">
+Trips
+</a>
+
+<a href="/blog" class="hover:text-white transition">
+Community
+</a>
+
+<a href="/contact" class="hover:text-white transition">
+Contact
+</a>
+
+</nav>
+
+<a href="/trips"
+class="bg-white text-black px-6 py-2 rounded-full text-sm font-semibold hover:bg-blue-500 hover:text-white transition">
+
+Book Trip
+
+</a>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div>
+
+<h1 class="text-6xl font-extrabold mb-6">
+Travel Beyond Boundaries
+</h1>
+
+<p class="text-gray-300 max-w-xl mx-auto text-lg">
+Discover the best travel experiences curated for young explorers.
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- TRIPS PREVIEW -->
+
+<section class="max-w-7xl mx-auto px-6 py-20">
+
+<h2 class="text-4xl font-bold mb-14">
+Popular Trips
+</h2>
+
+<div class="grid md:grid-cols-3 gap-10">
+
+<!-- GOA -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?q=80&w=1200">
+
+<div class="overlay">
+<p class="text-blue-400 text-xs mb-1">Beach Escape</p>
+<h3 class="text-2xl font-bold">Goa</h3>
+</div>
+
+</div>
+
+
+<!-- LADAKH -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1581791534721-e599df4417f7?q=80&w=1200">
+
+<div class="overlay">
+<p class="text-blue-400 text-xs mb-1">Mountain Adventure</p>
+<h3 class="text-2xl font-bold">Ladakh</h3>
+</div>
+
+</div>
+
+
+<!-- MUMBAI -->
+
+<div class="trip-card">
+
+<img src="https://images.unsplash.com/photo-1595658658481-d53d3f999875?q=80&w=1200">
+
+<div class="overlay">
+<p class="text-blue-400 text-xs mb-1">City Life</p>
+<h3 class="text-2xl font-bold">Mumbai</h3>
+</div>
+
+</div>
+
+</div>
+<script>
+const params = new URLSearchParams(window.location.search);
+const place = params.get("place");
+
+if(place){
+document.querySelectorAll(".gallery-item").forEach(img=>{
+if(!img.classList.contains(place)){
+img.style.display="none";
+}
+});
+}
+</script>
+
+</section>
+
+</body>
+</html>

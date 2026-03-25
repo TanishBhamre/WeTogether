@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Support — WE TOGETHER</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--primary:#0b76ff;
+--accent:#00c2ff;
+--dark:#041e2a;
+--light:#f8fbff;
+--border:#e2e8f0;
+}
+
+/* GLOBAL */
+
+body{
+margin:0;
+font-family:'Plus Jakarta Sans',sans-serif;
+background:var(--light);
+color:#0f172a;
+}
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 60px;
+background:rgba(4,30,42,0.75);
+backdrop-filter:blur(12px);
+z-index:1000;
+box-sizing:border-box;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:12px;
+text-decoration:none;
+color:white;
+}
+
+.logo img{
+width:42px;
+border-radius:10px;
+}
+
+.brand-title{
+font-weight:700;
+font-size:18px;
+}
+
+.brand-sub{
+font-size:10px;
+opacity:.7;
+letter-spacing:1px;
+text-transform:uppercase;
+}
+
+.nav-links{
+display:flex;
+gap:28px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-size:14px;
+opacity:.85;
+}
+
+.nav-links a:hover{
+opacity:1;
+color:#00c2ff;
+}
+
+.ai-btn{
+padding:8px 18px;
+border-radius:40px;
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+color:white;
+font-weight:600;
+}
+
+/* HERO HEADER */
+
+.hero{
+padding:160px 8% 80px;
+background:linear-gradient(135deg,#041e2a,#0b76ff);
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:clamp(2.5rem,5vw,3.5rem);
+margin-bottom:10px;
+}
+
+.hero p{
+opacity:.85;
+}
+
+/* FAQ SECTION */
+
+.container{
+max-width:850px;
+margin:auto;
+padding:80px 20px;
+}
+
+.faq-item{
+background:white;
+border:1px solid var(--border);
+border-radius:18px;
+margin-bottom:18px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.faq-item:hover{
+border-color:var(--primary);
+box-shadow:0 15px 35px rgba(0,0,0,0.05);
+}
+
+.faq-question{
+padding:22px 28px;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+cursor:pointer;
+font-weight:700;
+font-size:1.05rem;
+background:none;
+border:none;
+text-align:left;
+}
+
+.faq-answer{
+max-height:0;
+overflow:hidden;
+transition:max-height .3s ease-out;
+padding:0 28px;
+color:#64748b;
+font-size:.95rem;
+}
+
+.faq-item.active{
+border-color:var(--primary);
+}
+
+.faq-item.active .faq-answer{
+max-height:200px;
+padding-bottom:22px;
+}
+
+.icon{
+width:18px;
+height:18px;
+transition:.3s;
+}
+
+.faq-item.active .icon{
+transform:rotate(180deg);
+color:var(--primary);
+}
+
+/* HELP CARD */
+
+.help-card{
+margin-top:70px;
+background:#041e2a;
+color:white;
+padding:45px;
+border-radius:26px;
+text-align:center;
+}
+
+.help-card h3{
+margin-top:0;
+}
+
+.btn-contact{
+display:inline-block;
+margin-top:18px;
+background:linear-gradient(135deg,#0b76ff,#00c2ff);
+color:white;
+text-decoration:none;
+padding:14px 34px;
+border-radius:40px;
+font-weight:700;
+transition:.3s;
+}
+
+.btn-contact:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.nav-links{
+display:none;
+}
+
+.hero{
+padding-top:120px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<a href="/" class="logo">
+
+<img src="{{ url_for('static', filename='logo.png') }}">
+
+<div>
+<div class="brand-title">WE TOGETHER</div>
+<div class="brand-sub">Travel Beyond Boundaries</div>
+</div>
+
+</a>
+
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/trips">Trips</a>
+<a href="/gallery">Gallery</a>
+<a href="/blog">Blog</a>
+<a href="/faq">FAQ</a>
+<a href="/ai" class="ai-btn">AI Planner</a>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Help Center</h1>
+<p>Everything you need to know before your next adventure.</p>
+
+</section>
+
+<!-- FAQ -->
+
+<div class="container">
+
+<div id="faq-list">
+
+<div class="faq-item">
+<button class="faq-question">
+How do I book a trip?
+<svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</button>
+
+<div class="faq-answer">
+<p>Browse the Trips page, choose your destination and click Book Now. Our AI will guide you through booking instantly.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">
+Are trips safe for solo travelers?
+<svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</button>
+
+<div class="faq-answer">
+<p>Yes. Every trip includes verified stays, certified guides and a dedicated trip captain available 24/7.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">
+What is the refund policy?
+<svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</button>
+
+<div class="faq-answer">
+<p>Full refunds are available if cancelled 15 days before the trip. Otherwise travel credits are issued.</p>
+</div>
+</div>
+
+<div class="faq-item">
+<button class="faq-question">
+Is the AI planner free?
+<svg class="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+</svg>
+</button>
+
+<div class="faq-answer">
+<p>Yes! Our AI itinerary builder is free to use. Premium tools unlock after booking a trip.</p>
+</div>
+</div>
+
+</div>
+
+<div class="help-card">
+<h3>Still have questions?</h3>
+<p>We’re here to help you anytime.</p>
+<a href="mailto:support@wetogether.com" class="btn-contact">Contact Support</a>
+</div>
+
+</div>
+
+<script>
+
+document.querySelectorAll('.faq-question').forEach(button=>{
+button.addEventListener('click',()=>{
+
+const item = button.parentElement;
+
+document.querySelectorAll('.faq-item').forEach(el=>{
+if(el!==item) el.classList.remove('active');
+});
+
+item.classList.toggle('active');
+
+});
+});
+
+</script>
+
+</body>
+</html>
